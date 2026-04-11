@@ -1,2 +1,2 @@
 # JavaScript_YT
-A JavaScript repository learning from Chai and code youtube 
+A JavaScript repository learning from Chai and code youtube.
